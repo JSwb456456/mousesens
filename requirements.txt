@@ -1,0 +1,2 @@
+python-dotenv>=1.0.0
+seleniumbase>=4.49.0
